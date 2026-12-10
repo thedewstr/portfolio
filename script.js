@@ -205,6 +205,14 @@ if (skillCanvas) {
       href: "https://cp.certmetrics.com/CompTIA/en/public/verify/credential/HS4V9SFS01V1S4R2",
       linkLabel: "Verify credential..."
     },
+    pentest: {
+      glyph: "🎯",
+      kicker: "Certification · Unlocked",
+      title: "CompTIA PenTest+",
+      body: "Offensive security fundamentals: engagement planning and scoping, reconnaissance, vulnerability identification, exploitation, post-exploitation, and clear reporting.",
+      href: "https://www.linkedin.com/in/radewey/details/certifications/",
+      linkLabel: "View on LinkedIn..."
+    },
     cloudplus: {
       glyph: "☁️",
       kicker: "Certification · Newly unlocked",
@@ -268,6 +276,7 @@ if (skillCanvas) {
     ["aplus", "secplus", "unlocked"],
     ["aplus", "bs", "degree"],
     ["netplus", "cloudplus", "unlocked"],
+    ["secplus", "pentest", "unlocked"],
     ["secplus", "azure", "unlocked"],
     ["bs", "mba", "degree"],
     ["netplus", "jncia", "retired"],

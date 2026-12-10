@@ -94,15 +94,33 @@ a {
 }
 
 .logo-mark {
+  position: relative;
   display: grid;
   place-items: center;
   width: 42px;
   height: 42px;
+  overflow: hidden;
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 50%;
   background: linear-gradient(135deg, rgba(104,245,209,0.18), rgba(122,162,255,0.16));
   box-shadow: 0 0 28px rgba(104,245,209,0.14);
   color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.logo-mark img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.logo-initials {
+  position: relative;
+  z-index: 1;
 }
 
 .site-nav {
@@ -373,6 +391,60 @@ h3 {
   gap: 4px;
   padding: 16px 0;
   border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.profile-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 10px;
+}
+
+.profile-avatar {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 62px;
+  height: 62px;
+  overflow: hidden;
+  border: 1px solid rgba(104, 245, 209, 0.42);
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(104,245,209,0.18), rgba(122,162,255,0.16));
+  box-shadow: 0 0 24px rgba(104, 245, 209, 0.16);
+  color: var(--accent);
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.profile-avatar img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-avatar span {
+  position: relative;
+  z-index: 1;
+}
+
+.profile-id {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+.profile-id strong {
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+
+.profile-id span {
+  color: var(--muted);
+  font-size: 0.8rem;
 }
 
 .stat-line span {
