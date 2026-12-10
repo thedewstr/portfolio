@@ -210,8 +210,8 @@ if (skillCanvas) {
       kicker: "Certification · Unlocked",
       title: "CompTIA PenTest+",
       body: "Offensive security fundamentals: engagement planning and scoping, reconnaissance, vulnerability identification, exploitation, post-exploitation, and clear reporting.",
-      href: "https://www.linkedin.com/in/radewey/details/certifications/",
-      linkLabel: "View on LinkedIn..."
+      href: "https://cp.certmetrics.com/CompTIA/en/public/verify/credential/3b67f909d48d465d88467996e16759e1",
+      linkLabel: "Verify credential..."
     },
     cloudplus: {
       glyph: "☁️",
